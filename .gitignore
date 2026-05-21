@@ -1,0 +1,33 @@
+# Vivado generated folders
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.hbs/
+*.wdf/
+
+# Bitstream and implementation files
+*.bit
+*.bin
+*.mcs
+*.prm
+
+# Log and report files
+*.log
+*.jou
+*.str
+*.pb
+
+# Backup files
+*.bak
+*.backup
+
+# Vivado project files (keep .xpr if you want, delete this line if so)
+*.xpr
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
