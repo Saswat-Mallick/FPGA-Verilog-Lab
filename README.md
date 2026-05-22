@@ -40,7 +40,7 @@ Basic sequential storage elements — the building blocks of all synchronous dig
 Synchronous and asynchronous counter designs using flip-flop chains and clock enable logic.
 
 ### Registers — Bidirectional Shift Register
-An N-bit shift register capable of shifting data left or right based on a control signal.
+An 4-bit shift register capable of shifting data left or right based on a control signal.
 
 ### FSM — Finite State Machines
 Mealy and Moore machine implementations demonstrating state-based control logic.
